@@ -1,0 +1,29 @@
+<script>
+    class Payment{
+        amount;
+        pin;
+        account=0;
+
+    }
+    class PayUpi extends Payment{
+        pay(ac,pin){
+           this.ac=ac;
+           this.pin=pin; 
+        }
+        deposite(ac,pin,am){
+            if(this.ac==ac && this.pin==pin){
+                this.amount=parseFloat(this.amount)+parseFloat(am);
+                console.log(`Amount Deposited ${am} and Total Balance is ${this.amount}`);
+            }else{
+                console.log("sorry try again");
+            }
+        }
+    }
+    const obj=new PayUpi();
+    obj.pay(123456,1111);
+    obj.deposite(123456,1111,5000)
+    obj.deposite(23456,1111,5000
+
+    )
+
+</script>

@@ -1,0 +1,41 @@
+<script>
+    // class student{
+    //     static show(){
+    //         console.log("Static Method");
+    //     }
+    // }
+    // student.show();
+
+        // class Student{
+        //     constructor(){
+        //         this.name="rahul";
+        //     }
+        //     get getName(){
+        //         return this.name;
+        //     }
+        //     set setName(name){
+        //         this.name=name;
+        //     }
+        // }
+        //     let s1=new Student();
+        //     console.log(s1.getName);
+        //     s1.setName="shattu";
+        //     console.log(s1.getName);
+
+        class Parent {
+    show() {
+        console.log("Parent Class");
+    }
+}
+
+class Child extends Parent {
+    display() {
+        super.show();
+        console.log("Child Class");
+    }
+}
+
+let obj = new Child();
+
+obj.display();
+</script>

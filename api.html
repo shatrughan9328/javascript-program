@@ -1,0 +1,8 @@
+<script>
+    async function check(){
+        let a=await fetch('https://freedictionaryapi.com/api/v1/entries/{language}/{word}')
+        let b=await(a.json());
+        console.log(b);
+    }
+    check()
+</script>

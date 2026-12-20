@@ -1,0 +1,19 @@
+<script>
+  class Car {
+    name;
+    brand;
+    carStart(a, b) {
+      this.name = a;
+      this.brand = b;
+      console.log("car is starting");
+    }
+    carStop() {
+      console.log("car is stopping");
+    }
+  }
+
+  let ans = new Car();
+  ans.carStart("BMW", "BMW Motors");
+  ans.carStop();
+  console.log(ans);
+</script>

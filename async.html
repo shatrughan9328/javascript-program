@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script> 
+        let p=new Promise((resolve,rejected)=>{
+            let a=false;
+            if(a==true){
+                let obj={name:"shattu",branch:"cse"}
+                resolve(obj);
+            }else{
+                let obj={msg:"something went wrong"}
+                rejected(obj);
+            }
+        })
+        p.then((b)=>{
+            console.log(b.name);
+        }).catch((er)=>{
+            console.log(er.msg);
+        })
+    </script>
+</body>
+</html>
+

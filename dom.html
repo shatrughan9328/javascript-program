@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom</title>
+    <script>
+
+        let a=document.createElement('ul');
+        let li=document.createElement('li');
+        let p=document.createElement('p');
+        console.log(a) // <div></div>
+        console.log(li);
+        a.appendChild(li);
+        a.replaceChild(p,li);
+        a.removeChild(p);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

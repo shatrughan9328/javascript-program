@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let student={
+            name:"ayush sir",
+            age:23,
+            Branch:"CSE",
+            Course:"Btech"
+        }
+
+        let jsonObj=JSON.stringify(student);
+        localStorage.setItem("student",jsonObj)
+        localStorage.setItem("task","JS");
+        let data =localStorage.getItem("task");
+        console.log(data);
+        localStorage.removeItem("student");
+        localStorage.clear();
+
+    </script>
+</body>
+</html>

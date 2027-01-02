@@ -1,11 +1,99 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Validation</title>
+    <title>Form Validation</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 30px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 8px 20px;
+            cursor: pointer;
+        }
+    </style>
 </head>
+
 <body>
-    
+
+    <h2>Registration Form</h2>
+
+    Name:
+    <input type="text" id="sname" placeholder="Enter your name">
+    <br>
+
+    Father Name:
+    <input type="text" id="fname" placeholder="Enter father name">
+    <br>
+
+    Mobile Number:
+    <input type="text" id="mn" placeholder="Enter mobile number" maxlength="10">
+    <br>
+
+    <button onclick="data()">Submit</button>
+
+    <script>
+
+        function data() {
+
+            let sname = document.getElementById("sname");
+            let fname = document.getElementById("fname");
+            let mn = document.getElementById("mn");
+
+            // Regex Patterns
+            let namePattern = /^[A-Za-z]{2,}$/;
+            let fnamePattern = /^[A-Za-z ]{2,}$/;
+            let mobilePattern = /^[0-9]{10}$/;
+
+            // Student Name Validation
+            if (namePattern.test(sname.value.trim())) {
+                sname.style.border = "2px solid green";
+            }
+            else {
+                sname.style.border = "2px solid red";
+            }
+
+            // Father Name Validation
+            if (fnamePattern.test(fname.value.trim())) {
+                fname.style.border = "2px solid green";
+            }
+            else {
+                fname.style.border = "2px solid red";
+            }
+
+            // Mobile Number Validation
+            if (mobilePattern.test(mn.value)) {
+                mn.style.border = "2px solid green";
+            }
+            else {
+                mn.style.border = "2px solid red";
+            }
+
+            // All Fields Validation
+            if (
+                namePattern.test(sname.value.trim()) &&
+                fnamePattern.test(fname.value.trim()) &&
+                mobilePattern.test(mn.value)
+            ) {
+                alert("Form Submitted Successfully!");
+            }
+            else {
+                alert("Please enter valid details!");
+            }
+
+        }
+
+    </script>
+
 </body>
 </html>
